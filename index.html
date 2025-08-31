@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iPhone Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+   
+    .navbar-gradient {
+      background: linear-gradient(to right, #8b5cf6, #ec4899);
+    }
+    
+    .profile-img {
+      width: 48px;
+      height: 48px;
+      border: 2px dotted red;
+      border-radius: 50%;
+    }
+    
+    .product-img-wrapper {
+      width: 100%;
+      height: 300px; 
+      overflow: hidden;
+    }
+    
+    .product-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; 
+    }
+  </style>
+</head>
+<body class="bg-light" id="top">
+
+  
+  <nav class="navbar navbar-expand-md navbar-gradient shadow-md py-3" id="about">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center justify-content-between" href="#">
+        <img src="assets/logo/apple.jpg" alt="logo" class="profile-img">
+        <span class="fw-bold text-white ms-2">IPHONE</span>
+      </a>
+
+      <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-md-0 fw-semibold">
+          <li class="nav-item"><a class="nav-link text-white" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="index.html#buyModal">Services</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="index.html#mobile">Mobiles</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="index.html#offers">Offers</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="index.html#emi">EMI Offers</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="order.html">Order</a></li>
+        </ul>
+
+        <div class="d-flex flex-column align-items-start ms-md-3">
+          <img src="assets/img/profile.jpg" alt="profile" class="profile-img mb-2">
+          <a href="#" class="text-white text-decoration-none">Account</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <h1 class="text-center mt-4">Welcome to iPhone Store</h1>
+
+  <main>
+    <div class="container-fluid py-4" >
+      <div class="row g-4">
+
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 11</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphon-11.jpeg" alt="iphone-11" class="product-img">
+              </div>
+              <p class="card-text">
+                6.1‑inch Liquid Retina display, A13 Bionic chip, long battery life. 1 year Warranty.
+              </p>
+              <del>$50000</del> <span class="fw-bold text-danger ms-2">10% Off</span><br>
+              <span class="fw-bold">Price: $40000</span><br>
+               <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 11 Pro</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-11-pro.jpeg" alt="iphone-11-pro" class="product-img">
+              </div>
+              <p class="card-text">
+                6.1-inch Liquid Retina display, A13 Bionic chip, dual-camera system, 1 year AppleCare.
+              </p>
+              <del>$55000</del> <span class="fw-bold text-danger ms-2">15% Off</span><br>
+              <span class="fw-bold">Price: $46750</span><br>
+               <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 12</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-12.png" alt="iphone-12" class="product-img">
+              </div>
+              <p class="card-text">
+                6.1-inch OLED display, A14 Bionic chip, improved camera system, 1 year warranty.
+              </p>
+              <del>$60000</del> <span class="fw-bold text-danger ms-2">12% Off</span><br>
+              <span class="fw-bold">Price: $52800</span><br>
+              <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+        </div>
+
+      
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 12 Pro Max</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-12-pro-max.jpeg" alt="iphone-12-pro-max" class="product-img">
+              </div>
+              <p class="card-text">
+                6.7-inch Super Retina XDR display, A14 Bionic chip, triple-camera system, 2 year warranty.
+              </p>
+              <del>$70000</del> <span class="fw-bold text-danger ms-2">10% Off</span><br>
+              <span class="fw-bold">Price: $63000</span><br>
+              <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3" id="mobile">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 14</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-14.jpeg" alt="iphone-14" class="product-img">
+              </div>
+              <p class="card-text">
+                6.1‑inch Super Retina XDR display, A15 Bionic chip, dual-camera system, ProMotion 120Hz.
+              </p>
+              <del>$75000</del> <span class="fw-bold text-danger ms-2">10% Off</span><br>
+              <span class="fw-bold">Price: $67500</span><br>
+               <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 14 Pro</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-15-plus.jpg" alt="iphone-14-pro" class="product-img">
+              </div>
+              <p class="card-text">
+                6.1‑inch Super Retina XDR display, A16 Bionic chip, triple-camera system, always-on display.
+              </p>
+              <del>$95000</del> <span class="fw-bold text-danger ms-2">12% Off</span><br>
+              <span class="fw-bold">Price: $83600</span><br>
+              <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 15</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-16.jpeg" alt="iphone-15" class="product-img">
+              </div>
+              <p class="card-text">
+                6.1‑inch Super Retina XDR display,A16 Bionic chip,dual-camera system
+              </p>
+              <del>$85000</del> <span class="fw-bold text-danger ms-2">8% Off</span><br>
+              <span class="fw-bold">Price: $78200</span><br>
+              <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 15 Pro Max</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-16-pro.jpg" alt="iphone-15-pro-max" class="product-img">
+              </div>
+              <p class="card-text">
+                6.7‑inch Super Retina XDR display, A17 Bionic chip, triple-camera system, ProMotion 120Hz.
+              </p>
+              <del>$120000</del> <span class="fw-bold text-danger ms-2">15% Off</span><br>
+              <span class="fw-bold">Price: $102000</span><br>
+              <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+<section>
+  <h3 class="text-center my-2 mark" id="offers">Mobiles Offers</h3>
+    <table class="table table-bordered table-striped">
+
+        
+      
+      <thead class="table-dark text-center">
+        <tr>
+          <th>Mobile ID</th>
+          <th>Mobile Name</th>
+          <th>Mobile Price</th>
+          <th>Offers</th>
+          <th>Final Price</th>
+        </tr>
+      </thead>
+      <tbody class="text-center">
+        <tr class="table-light">
+          <td>IP123</td>
+          <td>iPhone 14</td>
+          <td>$75000</td>
+          <td>10% Off</td>
+          <td>$67500</td>
+        </tr>
+        <tr class="table-light">
+          <td>IP234</td>
+          <td>iPhone 14 Pro</td>
+          <td>$95000</td>
+          <td>12% Off</td>
+          <td>$83600</td>
+        </tr>
+        <tr class="table-light">
+          <td>IP456</td>
+          <td>iPhone 15</td>
+          <td>$85000</td>
+          <td>8% Off</td>
+          <td>$78200</td>
+        </tr>
+        <tr class="table-light">
+          <td>IP765</td>
+          <td>iPhone 15 Pro Max</td>
+          <td>$120000</td>
+          <td>15% Off</td>
+          <td>$102000</td>
+        </tr>
+        <tr class="table-light">
+          <td>IP987</td>
+          <td>iPhone 11 Pro</td>
+          <td>$55000</td>
+          <td>15% Off</td>
+          <td>$46750</td>
+        </tr>
+        <tr class="table-light">
+          <td>IP543</td>
+          <td>iPhone 12 Pro Max</td>
+          <td>$70000</td>
+          <td>10% Off</td>
+          <td>$63000</td>
+        </tr>
+        <tr class="table-light">
+          <td>IP876</td>
+          <td>iPhone 13</td>
+          <td>$75000</td>
+          <td>10% Off</td>
+          <td>$67500</td>
+        </tr>
+        <tr class="table-light">
+          <td>IP908</td>
+          <td>iPhone 13 Pro</td>
+          <td>$95000</td>
+          <td>12% Off</td>
+          <td>$83600</td>
+        </tr>
+      </tbody>
+    </table>
+
+</section>
+
+<section id="emi">
+  <div class="container-fluid mt-4">
+      <h3 class="text-center my-2 mark">Mobiles EMI Offers</h3>
+      <div class="row mt-3">
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 14</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-14.jpeg" alt="iphone-14" class="product-img">
+              </div>
+              <p class="card-text">
+                6.7-inch Super Retina XDR display, A17 Bionic chip, triple-camera system, ProMotion 120Hz.
+              </p>
+              <del>$120000</del> <span class="fw-bold text-danger ms-2">30% Off</span><br>
+              <span class="fw-bold">Price: $62000</span><br>
+               <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+          </div>
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 15</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-15-plus.jpg" alt="iphone-15" class="product-img">
+              </div>
+              <p class="card-text">
+                6.7-inch Super Retina XDR display, A17 Bionic chip, triple-camera system, ProMotion 120Hz.
+              </p>
+              <del>$100000</del> <span class="fw-bold text-danger ms-2">20% Off</span><br>
+              <span class="fw-bold">Price: $85000</span><br>
+               <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+          </div>
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 15 Pro</h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-x.jpeg" alt="iphone-15-pro" class="product-img">
+              </div>
+              <p class="card-text">
+                6.7-inch Super Retina XDR display, A17 Bionic chip, triple-camera system, ProMotion 120Hz.
+              </p>
+              <del>$109000</del> <span class="fw-bold text-danger ms-2">30% Off</span><br>
+              <span class="fw-bold">Price: $99999</span><br>
+               <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+          </div>
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card h-100 border border-dark">
+            <div class="card-body text-center">
+              <h5 class="card-title">iPhone 16 Pro </h5>
+              <div class="product-img-wrapper mb-2">
+                <img src="assets/img/iphone-16-pro.jpg" alt="iphone-15-pro-max" class="product-img">
+              </div>
+              <p class="card-text">
+                6.7-inch Super Retina XDR display, A17 Bionic chip, triple-camera system, ProMotion 120Hz.
+              </p>
+              <del>$160000</del> <span class="fw-bold text-danger ms-2">10% Off</span><br>
+              <span class="fw-bold">Price: $101999</span><br>
+              <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#buyModal">
+    Buy Now
+  </button>
+            </div>
+          </div>
+          </div>
+      </div>
+    </div>
+
+</section>
+
+
+
+
+
+ 
+<div class="modal fade" id="buyModal" tabindex="-1" aria-labelledby="buyModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      
+     
+      <div class="modal-header">
+        <h5 class="modal-title" id="buyModalLabel">Apple Mobiles Form Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+     
+      <div class="modal-body">
+        <form  action="order.html" method="get">
+          <div class="mb-3">
+            <label for="id" class="form-label fw-bold">Mobile ID:</label>
+            <input type="text" class="form-control" id="id" placeholder="Enter Mobile ID" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="name" class="form-label fw-bold">Mobile Name:</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter Mobile Name" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="price" class="form-label fw-bold">Mobile Price:</label>
+            <input type="text" class="form-control" id="price" placeholder="Enter Mobile Price" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="quantity" class="form-label fw-bold">Mobile Quantity:</label>
+            <input type="text" class="form-control" id="quantity" placeholder="Enter Mobile Quantity" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="category" class="form-label fw-bold">Mobile Category:</label>
+            <select id="category" class="form-select">
+              <option value="EMI">EMI</option>
+              <option value="Credit">Credit Cards</option>
+              <option value="Debit">Debit Cards</option>
+              <option value="Cash">Cash</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label for="description" class="form-label fw-bold">Mobile Description:</label>
+            <input type="text" class="form-control" id="description" placeholder="Enter Mobile Description" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-bold">Online Choose APP:</label>
+            <div class="d-flex gap-3">
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="delivery" id="Amazon">
+                <label class="form-check-label fw-bold" for="Amazon">Amazon</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="delivery" id="Flipkart">
+                <label class="form-check-label fw-bold" for="Flipkart">Flipkart</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="delivery" id="Snapdeal">
+                <label class="form-check-label fw-bold" for="Snapdeal">Snapdeal</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </div>
+        </form>
+      </div>
+
+     
+    
+
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-white text-center py-3 mt-3">
+
+  <span class="d-block">Contact: 8656789123</span>
+  <span class="d-block">Email: apple2gA1@gmail.com</span>
+  <span class="d-block">Address: 123 Main Street, City, Country</span>
+  <span clase="d-block">Website: https://apple.com</span>
+  <span class="d-block text-end me-4 "><a href="index.html#top" class="text-white border border-white border-3 rounded-pill p-1 text-decoration-none bg-primary">Back to Top</a></span>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+</body>
+</html>

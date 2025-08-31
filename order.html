@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" x-data="{ open: false }">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Navbar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+</head>
+<body class="bg-gray-100">
+
+
+  <nav class="bg-gradient-to-r from-purple-500 to-pink-500 shadow-md text-white">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between md-justify-between">
+
+   
+      <div class="flex items-center space-x-3">
+        <img src="assets/logo/apple.jpg" alt="logo" class="w-12 h-12 border-2 border-dotted border-red-600 rounded-full">
+        <span class="font-bold text-lg">MyBrand</span>
+      </div>
+
+     
+      <div class="hidden md:flex space-x-6 font-semibold">
+        <a href="index.html" class="hover:text-gray-200">Home</a>
+        <a href="index.html#about" class="hover:text-gray-200">About</a>
+        <a href="index.html#services" class="hover:text-gray-200">Services</a>
+        <a href="index.html#offers" class="hover:text-gray-200">Mobiles</a>
+        <a href="index.html#emi" class="hover:text-gray-200">Offers</a>
+        <a href="index.html#emi" class="hover:text-gray-200">EMI Offers</a>
+        <a href="index.html#contact" class="hover:text-gray-200">Contact</a>
+      </div>
+
+
+      <div class="hidden md:flex flex-col items-end text-right">
+        <img src="assets/img/profile.jpg" alt="profile" class="w-12 h-12 border-2 border-dotted border-red-600 rounded-full">
+        <a href="#" class="hover:text-gray-200 text-sm">Account</a>
+      </div>
+
+    
+      <button @click="open = !open" class="md:hidden text-white focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path x-show="!open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+          <path x-show="open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    
+    <div x-show="open" class="md:hidden px-6 pb-4 space-y-3 font-semibold bg-purple-600 rounded-b-lg">
+      <a href="index.html" class="block hover:text-gray-200">Home</a>
+      <a href="index.html#about" class="block hover:text-gray-200">About</a>
+      <a href="index.html#services" class="block hover:text-gray-200">Services</a>
+      <a href="index.html#mobile" class="block hover:text-gray-200">Mobiles</a>
+      <a href="index.html#offers" class="block hover:text-gray-200">Offers</a>
+      <a href="index.html#emi" class="block hover:text-gray-200">EMI Offers</a>
+      <a href="index.html#contact" class="block hover:text-gray-200">Contact</a>
+      <div class="flex items-center space-x-3 pt-2 border-t border-purple-400">
+        <img src="assets/img/profile.jpg" alt="profile" class="w-10 h-10 border-2 border-dotted border-red-600 rounded-full">
+        <a href="#" class="hover:text-gray-200">Account</a>
+      </div>
+    </div>
+  </nav>
+  <h1 class="text-3xl font-bold mb-4 text-center mt-4 text-gray-600">Welcome to MyBrand Apple Store</h1>
+    <h2 class="text-2xl font-bold mb-4 text-center">iPhone 16</h2>
+
+  <div class="container mx-auto px-6 py-4 flex justify-center align-items-center h-200">
+    
+    <img src="assets/img/iphone-16.jpeg" alt="iphone" class="w-100">
+    </div>
+    <footer class="bg-gray-800 text-white text-center mt-4 py-4">
+  <p>&copy; 2025 Your Company. All rights reserved. Thank you for visiting our website!</p>
+</footer>
+</body>
+</html>
